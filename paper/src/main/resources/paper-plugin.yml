@@ -1,0 +1,6 @@
+name: '%name%'
+main: '%main%'
+version: '%version%'
+api-version: '1.21'
+description: 'A Minecraft plugin to put the server into maintenance mode.'
+author: '%author%'

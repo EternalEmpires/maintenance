@@ -1,0 +1,8 @@
+{
+  "id": "%id%",
+  "name": "%name%",
+  "version": "%version%",
+  "description": "A Minecraft plugin for Eternal Empires to put the server into maintenance mode.",
+  "author": "%author%",
+  "main": "%main%"
+}
